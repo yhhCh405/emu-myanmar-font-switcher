@@ -1,0 +1,5 @@
+.DS_Store
+*.ttf
+*.otf
+*.sha256
+.cache/
